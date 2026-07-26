@@ -1,0 +1,6 @@
+{
+  "name": "Dermatologist Clinic Landing Page",
+  "description": "High-trust, conversion-optimized landing page for Dr. Radhika Sen Dermatology Clinic in Delhi NCR with Google Maps integration and WhatsApp appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
